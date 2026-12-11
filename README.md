@@ -1,4 +1,4 @@
-# Email Marketing Analysis – SQL
+# Email Marketing Analysis - SQL
 
 ## Opis projektu
 
